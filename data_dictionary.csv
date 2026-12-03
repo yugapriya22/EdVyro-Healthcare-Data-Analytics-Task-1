@@ -1,0 +1,11 @@
+Field_Name,Data_Type,Classification,Description,Validation_Rule,Privacy_Reason
+PatientID,String,Pseudonymous Identifier,Unique coded patient identifier,Must be unique and non-empty,Coded identifier; still treated as sensitive
+Age,Integer,Demographic,Age of the patient,Must be between 0 and 120,Demographic information
+Gender,String,Demographic,Gender category,Must be a valid recorded category,Demographic information
+Diagnosis,String,Clinical,Patient medical diagnosis,Must not be empty,Clinical information
+PrimaryMedication,String,Clinical,Main prescribed medication,Must not be empty,Medication information
+DosageMg,Float,Clinical,Medication dosage in milligrams,Must be greater than 0,Medication information
+TreatmentDurationDays,Integer,Clinical,Duration of treatment in days,Must be a positive integer,Treatment information
+Readmitted,String,Clinical / Administrative,Patient readmission status,Must contain Yes or No,Healthcare administrative information
+BloodPressure,String,Clinical,Blood pressure reading,Must follow systolic/diastolic format,Clinical measurement
+CholesterolLevel,Integer,Clinical,Cholesterol measurement,Must be non-negative,Clinical measurement

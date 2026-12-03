@@ -1,0 +1,11 @@
+Metric,Result
+Original Records,10
+Cleaned Records,10
+Total Columns,10
+Missing Values,0
+Duplicate Patient IDs,0
+Invalid Age,0
+Invalid Dosage,0
+Invalid Treatment Duration,0
+Invalid Readmission,0
+Invalid BP Format,0
